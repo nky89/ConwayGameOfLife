@@ -1,0 +1,31 @@
+.game-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.game-controls button {
+  padding: 0.4rem 0.8rem;
+}
+
+.game-controls button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.game-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.speed-control {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.speed-control button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+}

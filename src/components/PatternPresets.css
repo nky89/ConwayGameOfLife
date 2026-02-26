@@ -1,0 +1,16 @@
+.pattern-presets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.preset-group {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.preset-group button {
+  padding: 0.3rem 0.5rem;
+  font-size: 0.9em;
+}
